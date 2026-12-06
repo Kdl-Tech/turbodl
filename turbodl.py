@@ -32,7 +32,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "1.9.2"
+VERSION = "1.9.3"
+SOUTIEN_URL = "https://buymeacoffee.com/kdltech"   # soutien financier (décision Karim 27/11)
 UA = (f"Mozilla/5.0 (Windows NT 10.0; Win64; x64) TurboDL/{VERSION}" if sys.platform == "win32"
       else f"Mozilla/5.0 (X11; Linux x86_64) TurboDL/{VERSION}")
 CHUNK = 256 * 1024             # taille de lecture réseau
@@ -1421,6 +1422,11 @@ def gui(initial=None):
             c.create_line(X(12, 4, 12, 16), **ln)
             c.create_line(X(7, 11, 12, 16, 17, 11), **ln)
             c.create_line(X(5, 20, 19, 20), **ln)
+        elif kind == "cup":
+            c.create_line(X(5, 9, 5, 15, 7, 19, 15, 19, 17, 15, 17, 9, 5, 9), **ln)
+            c.create_line(X(17, 11, 19.5, 11, 20.5, 13, 19.5, 15, 17, 15), **ln)
+            c.create_line(X(9, 3.5, 9, 6), **ln)
+            c.create_line(X(13, 3.5, 13, 6), **ln)
         elif kind == "bolt":
             c.create_polygon(X(13.5, 2, 5, 13.5, 11, 13.5, 9.5, 22, 19, 9.5, 12.8, 9.5),
                              fill=col, width=0)
@@ -1683,6 +1689,8 @@ def gui(initial=None):
               cmd=lambda: install_extension()).pack(fill="x", pady=2)
     side_line(sfoot, "Associer les .torrent", icon="magnet", color=FAINT,
               cmd=lambda: associate()).pack(fill="x", pady=2)
+    side_line(sfoot, "Soutenir KDL TECH (TurboDL reste gratuit)", icon="cup", color=ACC,
+              cmd=lambda: __import__("webbrowser").open(SOUTIEN_URL)).pack(fill="x", pady=(8, 2))
 
     # ----------------------------------------------------------- zone principale
     main = tk.Frame(root, bg=BG, padx=32, pady=24)

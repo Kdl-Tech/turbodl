@@ -23,8 +23,12 @@
 - Thèmes clair et sombre (suit Windows ou le bureau Linux), mise en veille bloquée pendant les téléchargements.
 
 ### Installer
-- **Windows** : `TurboDL-1.9.1.exe` sur [kdl-tech.fr](https://kdl-tech.fr/logiciels/turbodl/).
-- **Linux (Debian, Ubuntu, Mint…)** : `turbodl_1.9.1_all.deb` sur [kdl-tech.fr](https://kdl-tech.fr/logiciels/turbodl/), puis `sudo apt install ./turbodl_1.9.1_all.deb` (installe aussi Python, Tk et libtorrent).
+- **Windows** : `TurboDL-1.9.3.exe` sur [kdl-tech.fr](https://kdl-tech.fr/logiciels/turbodl/).
+- **Linux (Debian, Ubuntu, Mint…)** : `turbodl_1.9.3_all.deb` sur [kdl-tech.fr](https://kdl-tech.fr/logiciels/turbodl/), puis `sudo apt install ./turbodl_1.9.3_all.deb` (installe aussi Python, Tk et libtorrent).
+
+### Nouveautés 1.9.3
+
+- Lien « Soutenir KDL TECH » en bas de la barre latérale : TurboDL reste gratuit, un café offert aide une jeune entreprise à le faire vivre.
 
 ### Nouveautés 1.9.2
 
@@ -83,8 +87,12 @@ python -m PyInstaller --noconfirm --onefile --windowed --name TurboDL --icon tur
 - Light and dark themes (follows Windows or the Linux desktop); sleep is blocked while downloading.
 
 ### Install
-- **Windows**: `TurboDL-1.9.1.exe` from [kdl-tech.fr](https://kdl-tech.fr/en/software/turbodl/).
-- **Linux (Debian, Ubuntu, Mint…)**: `turbodl_1.9.1_all.deb` from [kdl-tech.fr](https://kdl-tech.fr/en/software/turbodl/), then `sudo apt install ./turbodl_1.9.1_all.deb`.
+- **Windows**: `TurboDL-1.9.3.exe` from [kdl-tech.fr](https://kdl-tech.fr/en/software/turbodl/).
+- **Linux (Debian, Ubuntu, Mint…)**: `turbodl_1.9.3_all.deb` from [kdl-tech.fr](https://kdl-tech.fr/en/software/turbodl/), then `sudo apt install ./turbodl_1.9.3_all.deb`.
+
+### What's new in 1.9.3
+
+- « Soutenir KDL TECH » (support) link at the bottom of the sidebar: TurboDL stays free, buying us a coffee helps a young company keep it going.
 
 ### What's new in 1.9.2
 
